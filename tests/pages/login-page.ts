@@ -1,8 +1,8 @@
-import { Locator, Page } from '@playwright/test'
+import type { Locator, Page } from '@playwright/test'
 import { OrderPage } from './order-page'
 import { SERVICE_URL } from '../../config/env-data'
 
-export class LoginPage {
+export class LoginPage  {
   readonly page: Page
   readonly url: string = SERVICE_URL
   readonly signInButton: Locator
@@ -30,4 +30,7 @@ export class LoginPage {
   }
 
   // continue with the rest of the implementation below
+  async verifyLanguageSelector() {
+
+  }
 }
